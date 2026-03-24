@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Demo Form</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <div class="container">
+      <div class="glass-panel">
+        <h1>Connect with us</h1>
+        <p class="subtitle">Enter your details to send a message</p>
+        <form id="contact-form">
+          <div class="input-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="John Doe">
+          </div>
+          <div class="input-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="john@example.com">
+          </div>
+          <div class="input-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Hello world!"></textarea>
+          </div>
+          <button type="submit" id="submit-btn">
+            <span>Send Message</span>
+            <div class="spinner disabled" id="spinner"></div>
+          </button>
+        </form>
+        <div id="response-message" class="hidden"></div>
+      </div>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
